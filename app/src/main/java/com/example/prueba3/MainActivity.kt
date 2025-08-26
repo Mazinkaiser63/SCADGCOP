@@ -33,7 +33,7 @@ class MainActivity : AppCompatActivity() {
             override fun handleOnBackPressed() {
                 // Mostrar diálogo de confirmación
                 MaterialAlertDialogBuilder(this@MainActivity)
-                    .setTitle("Confirmar salida")
+                    .setTitle("Realmente quieres salir de la aplicación?")
                     .setMessage("¿Estás seguro de que quieres salir de la aplicación?")
                     .setNegativeButton("No") { dialog, _ ->
                         dialog.dismiss()
